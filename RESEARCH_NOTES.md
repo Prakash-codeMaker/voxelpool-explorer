@@ -4,11 +4,13 @@ Date: 2026-10-11
 
 ## Executive decision
 
-Build a focused, interactive research lab for voxel-pooling workloads rather than a general-purpose kernel optimization arena. The project currently runs portable CPU implementations so that the workload generator, correctness gate, experiment schema, and UI can be developed without special hardware access.
+Build a focused, interactive research lab for voxel-pooling workloads rather than a general-purpose kernel optimization arena. The project runs portable CPU implementations and includes a preliminary workload-aware strategy-selection experiment, allowing the workload generator, correctness gate, experiment schema, and UI to be evaluated without special hardware access.
 
 The intended research question is:
 
 > Can workload metadata (shape, channel count, destination occupancy and collision distribution) help predict which voxel-pooling strategy performs best on held-out workloads?
+
+The included 2026-10-11 report evaluates a 3-nearest-neighbour selector on 12 held-out configurations: 75.00% selection accuracy versus 58.33% for the best fixed-strategy baseline. This small split is preliminary evidence, not a validated general result.
 
 This is a hypothesis, not a result. The current implementation does not yet test a trained predictor or a held-out strategy selector. It establishes the experiment infrastructure needed to investigate that question.
 
@@ -66,7 +68,7 @@ Quadric's public material includes a voxel-pooling custom-op tutorial and source
 2. Repeat runs under controlled system load; preserve raw samples and software/environment versions.
 3. Compare held-out workload families rather than choosing and reporting only the best input.
 4. Establish whether profiling evidence supports any proposed bottleneck explanation.
-5. Implement and evaluate a workload-aware selector against fixed strategies and simple heuristics under the same tuning budget.
+5. Repeat the existing selector evaluation across multiple grouped splits, larger held-out sets, and new workload families; report accuracy and regret distributions against fixed-strategy and simple-heuristic baselines.
 6. For a Quadric backend, obtain access, run the official tutorial unchanged, record SDK/toolchain versions, and confirm the exact CCL semantics and correctness requirements before adapting any code.
 7. Keep CPU milliseconds, CUDA wall-clock timings and Quadric simulator cycles as separate metrics. Never combine them into one speedup number.
 8. Publish negative results and regressions alongside wins.
