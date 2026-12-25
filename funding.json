@@ -48,7 +48,7 @@
         "guid": "six-month-maintainer-plan",
         "status": "active",
         "name": "Six-month maintainer fellowship for reproducible benchmarking",
-        "description": "Proposed request: INR 225,000 as a one-time six-month project/maintainer grant. Indicative allocation: INR 180,000 for dedicated maintainer time; INR 15,000 for test hardware and CI; INR 15,000 for compute/storage; and INR 15,000 for documentation, external reproduction support, and community engagement. Milestones: Months 1–2 — strengthen correctness contracts, numerical edge-case tests, CI, and environment capture; Months 3–4 — implement documented workload import/replay and expand repeated, grouped held-out evaluations with transparent baselines and performance-regret reporting; Months 5–6 — improve experiment metadata and export artifacts, publish reproducibility instructions, invite external reproductions, and release a documented research update with limitations and a maintenance roadmap. The project will publish code, methodology, tests, and results openly. No accelerator-performance claim will be made without a verified backend and measurements.",
+        "description": "Six-month plan (INR 225,000): INR 180,000 maintainer time; INR 15,000 testing/CI; INR 15,000 compute/storage; INR 15,000 documentation, external reproductions and community engagement. Months 1–2: correctness contracts, numerical edge-case tests, CI and environment capture. Months 3–4: workload replay and held-out evaluations with transparent baselines. Months 5–6: reproducibility docs, export artifacts, external reproductions, public research update and maintenance roadmap.",
         "amount": 225000,
         "currency": "INR",
         "frequency": "one-time",
