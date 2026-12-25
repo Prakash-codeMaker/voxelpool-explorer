@@ -1,0 +1,61 @@
+{
+  "$schema": "https://fundingjson.org/schema/v1.1.0.json",
+  "version": "v1.1.0",
+  "entity": {
+    "type": "individual",
+    "role": "maintainer",
+    "name": "Prakash Chand Jain",
+    "email": "p9340297@gmail.com",
+    "description": "Independent software engineer and undergraduate Information Technology student based in Pune, India. Creator and maintainer of VoxelPool Explorer, an MIT-licensed research prototype for reproducible CPU benchmarking, correctness-gated performance comparison, and workload-aware strategy-selection experiments.",
+    "webpageUrl": {
+      "url": "https://github.com/Prakash-codeMaker"
+    }
+  },
+  "projects": [
+    {
+      "guid": "voxelpool-explorer",
+      "name": "VoxelPool Explorer",
+      "description": "An open-source, CPU-first research lab for exploring voxel-pooling accumulation strategies. It combines seeded workload generation, a Python reference implementation, NumPy candidate strategies, correctness-gated timing, repeated measurements, a FastAPI backend, a React/TypeScript dashboard, and machine-readable experiment exports. The current project is a research prototype: it does not claim a verified CUDA, NPU, or accelerator backend. The proposed work will improve numerical correctness contracts, reproducibility, workload replay, held-out evaluation, and public research artifacts.",
+      "webpageUrl": {
+        "url": "https://github.com/Prakash-codeMaker/voxelpool-explorer"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/Prakash-codeMaker/voxelpool-explorer"
+      },
+      "licenses": [
+        "spdx:MIT"
+      ],
+      "tags": [
+        "developer-tools",
+        "scientific-computing",
+        "benchmarking",
+        "python",
+        "numpy",
+        "reproducibility"
+      ]
+    }
+  ],
+  "funding": {
+    "channels": [
+      {
+        "guid": "private-bank-transfer",
+        "type": "bank",
+        "description": "Payment details can be shared privately if a grant is approved. No bank account information is published in this manifest."
+      }
+    ],
+    "plans": [
+      {
+        "guid": "six-month-maintainer-plan",
+        "status": "active",
+        "name": "Six-month maintainer fellowship for reproducible benchmarking",
+        "description": "Proposed request: INR 225,000 as a one-time six-month project/maintainer grant. Indicative allocation: INR 180,000 for dedicated maintainer time; INR 15,000 for test hardware and CI; INR 15,000 for compute/storage; and INR 15,000 for documentation, external reproduction support, and community engagement. Milestones: Months 1–2 — strengthen correctness contracts, numerical edge-case tests, CI, and environment capture; Months 3–4 — implement documented workload import/replay and expand repeated, grouped held-out evaluations with transparent baselines and performance-regret reporting; Months 5–6 — improve experiment metadata and export artifacts, publish reproducibility instructions, invite external reproductions, and release a documented research update with limitations and a maintenance roadmap. The project will publish code, methodology, tests, and results openly. No accelerator-performance claim will be made without a verified backend and measurements.",
+        "amount": 225000,
+        "currency": "INR",
+        "frequency": "one-time",
+        "channels": [
+          "private-bank-transfer"
+        ]
+      }
+    ]
+  }
+}
